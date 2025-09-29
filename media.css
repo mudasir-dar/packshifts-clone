@@ -1,0 +1,175 @@
+@media only screen and (min-width: 200px) and (max-width: 575px){
+	.header-mid{
+		padding: 0px 5px;
+	}
+
+	.header-mid button{
+		padding: 5px 10px;
+		font-size: 13px;
+	}
+
+	.header-mid img{
+		width: 40%;
+	}
+	#banner-section{
+		padding: 40px 0px ;
+	}
+
+	.banner-section-mid{
+		flex-direction: column;
+		padding: 0px 10px;
+	}
+	.banner-content h1{
+		font-size: 15px;
+		font-weight: bold;
+		line-height: 25px;
+		padding-bottom: 10px;
+		text-align: center;
+	}
+	.banner-content h2{
+		font-size: 12px;
+		text-align: center;
+	}
+	.banner-content p{
+		font-size: 10px;
+		padding-top: 10px;
+		text-align: center;
+	}
+	.banner-2logos {
+		justify-content: center;
+	}
+	.banner-2logos img{
+		width: 100px;
+	}
+	.packing-vids-mid{
+		padding: 5px 10px;
+	}
+	.packing-vids-mid h3{
+		font-size: 18px;
+		padding-top: 12px;
+	}
+	.packing-vids-yt{
+		flex-direction: column;
+	}
+
+	.core-services{
+		padding: 10px 0px;
+	}
+	.core-services-mid h3{
+		font-size: 18px;
+		padding-top: 5px
+	}
+	.services-section{
+		margin-top: 6px;
+		flex-direction: column;
+		padding: 5px 10px;
+	}
+	
+	.service-item-content p{
+		padding: 10px;
+	}
+	.why-packshifts-mid{
+		padding: 0px 10px;
+	}
+	
+	.why-packshifts-mid h3{
+		font-size: 18px;
+	}
+	.why-packshifts-mid h4{
+		font-size: 13px;
+		padding: 5px 0px;
+	}
+	.why-us-card{
+		flex-basis: 40%;
+		margin: 1%;
+		padding: 5px 10px;
+		margin-bottom: 10px;
+	}
+	.why-us-card>img{
+		width: 80%%;
+	}
+	.our-achievements-mid{
+		padding: 10px 10px;
+	}
+	.our-achievements-mid h3{
+		font-size: 18px;
+	}
+	.our-achievements-mid h4{
+		font-size: 14px;
+	}
+	.achievements-section{
+		padding: 20px 0px;
+		flex-wrap: wrap;
+	}
+	.achievements{
+		flex-basis: 48%;
+		margin-top: 10px;
+	}
+	.happy-customers-mid{
+		padding: 20px 0px;
+	}
+	.happy-customers-mid h3{
+		font-size: 18px;
+	}
+	.customer-card{
+		margin-top: 20px;
+		padding-bottom: 10px;
+		display: flex;
+		flex-direction: column;
+	}
+	.card-profile{
+		width: 31%;
+		height: 27%;
+		top: 10px;
+		left: 90px;
+		gap: 5px;
+	}
+	.customer-card p{
+		margin: 20px 30px;
+		padding-top: 170px;
+		font-size: 15px;
+	}
+	.our-clients{
+		padding: 15px 0px;
+	}
+	.our-clients-mid h3{
+		font-size: 18px;
+	}
+	.clients-sections{
+		flex-wrap: wrap;
+	}
+	.clients-sections img{
+		flex-basis: 95%;
+		padding: 5px 10px;
+	}
+	.our-branches{
+		padding: 20px 0px;
+	}
+	.our-branches-mid>h3{
+		font-size: 18px;
+	}
+
+	.branches-section{
+		flex-direction: column;
+	}
+	.branches{
+		margin: 10px 15px;
+	}
+	.packshift-places{
+		padding: 20px 0px;
+	}
+	.packshift-places-mid>h3{
+		font-size: 18px;
+	}
+	.places-section{
+		flex-direction: column;
+		align-items: center;
+	}
+	.places{
+		padding-top: 10px;
+		align-items: center;
+	}
+	.places h3{
+		font-size: 18px;
+	}
+}
